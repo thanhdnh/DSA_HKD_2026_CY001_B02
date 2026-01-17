@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "DSA_HKD_2026_CY001/1.0.0": {
+        "runtime": {
+          "DSA_HKD_2026_CY001.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "DSA_HKD_2026_CY001/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

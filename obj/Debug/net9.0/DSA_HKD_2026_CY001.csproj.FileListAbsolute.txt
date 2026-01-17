@@ -1,0 +1,14 @@
+/Users/hoangthanh/DSA_HKD_2026_CY001/B02/bin/Debug/net9.0/DSA_HKD_2026_CY001
+/Users/hoangthanh/DSA_HKD_2026_CY001/B02/bin/Debug/net9.0/DSA_HKD_2026_CY001.deps.json
+/Users/hoangthanh/DSA_HKD_2026_CY001/B02/bin/Debug/net9.0/DSA_HKD_2026_CY001.runtimeconfig.json
+/Users/hoangthanh/DSA_HKD_2026_CY001/B02/bin/Debug/net9.0/DSA_HKD_2026_CY001.dll
+/Users/hoangthanh/DSA_HKD_2026_CY001/B02/bin/Debug/net9.0/DSA_HKD_2026_CY001.pdb
+/Users/hoangthanh/DSA_HKD_2026_CY001/B02/obj/Debug/net9.0/DSA_HKD_2026_CY001.GeneratedMSBuildEditorConfig.editorconfig
+/Users/hoangthanh/DSA_HKD_2026_CY001/B02/obj/Debug/net9.0/DSA_HKD_2026_CY001.AssemblyInfoInputs.cache
+/Users/hoangthanh/DSA_HKD_2026_CY001/B02/obj/Debug/net9.0/DSA_HKD_2026_CY001.AssemblyInfo.cs
+/Users/hoangthanh/DSA_HKD_2026_CY001/B02/obj/Debug/net9.0/DSA_HKD_2026_CY001.csproj.CoreCompileInputs.cache
+/Users/hoangthanh/DSA_HKD_2026_CY001/B02/obj/Debug/net9.0/DSA_HKD_2026_CY001.dll
+/Users/hoangthanh/DSA_HKD_2026_CY001/B02/obj/Debug/net9.0/refint/DSA_HKD_2026_CY001.dll
+/Users/hoangthanh/DSA_HKD_2026_CY001/B02/obj/Debug/net9.0/DSA_HKD_2026_CY001.pdb
+/Users/hoangthanh/DSA_HKD_2026_CY001/B02/obj/Debug/net9.0/DSA_HKD_2026_CY001.genruntimeconfig.cache
+/Users/hoangthanh/DSA_HKD_2026_CY001/B02/obj/Debug/net9.0/ref/DSA_HKD_2026_CY001.dll
